@@ -4,6 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="home.css" />
+    <script async src="scripts/main.js"></script>
+    <script async src="scripts/projects.js"></script>
     <title>My test page</title>
   </head>
   <body>
@@ -14,8 +16,16 @@
         <a href="home.html">Home</a>
         <a href="projects.html">Projects</a>
         <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
     </nav>
     <section>
+        <select class="filter">
+            <option value="feature">Featured</option>
+            <option value="recent">Recent</option>
+            <option value="oldest">Oldest</option>
+            <option value="front">Frontend</option>
+            <option value="back">Backend</option>
+        </select>
         <p>Here are my projects:</p>
         <projects>
             <a href="budgetbuddy.html" class = "proj">
@@ -34,9 +44,15 @@
                 <p>This is a project about...</p>
             </a>
         </projects>
+        <label class="switch">
+            <input type="checkbox" id="mySwitch" />
+            <span class="slider" aria-hidden="true"></span>
+            <span class="label-text">Light Mode</span>
+        </label>
     </section>
     <footer>  
         <p>Copyright 2026 John Garner</p>
+        <button class="scroll">^</button>
     </footer>
   </body>
 </html>
